@@ -1,0 +1,1 @@
+sth went wrong with declaration of BugMod::BugMod()
